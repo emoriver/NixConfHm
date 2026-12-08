@@ -72,6 +72,22 @@
     # Ethernet — DHCP automatico
     interfaces.eth0.useDHCP = true;
 
+    ##── WiFi (opzionale) ────────────────────────────────────────────────────
+    #wireless = {
+    #  enable = true;
+    #  networks = {
+    #    "aegm1" = {
+    #      psk = "Zuccherificio/22#";
+    #      priority = 10;
+    #    };
+    #    "aegm3" = {
+    #      psk = "Blackhornb2021!";
+    #      priority = 5;
+    #    };
+    #  };
+    #};
+
+    #wireless.enable = false;
     networkmanager.enable = true;
 
     firewall = {
@@ -111,6 +127,12 @@
       '';
     };
   };
+
+  # se il tc parte prima che sia pronto il wi-fi non si connette: in questo modo ritenta ogni 10s
+  #systemd.services.wpa_supplicant = {
+  #  serviceConfig.Restart = "always";
+  #  serviceConfig.RestartSec = "10s";
+  #};
 
   # ── Blocco del Risparmio Energetico (Sempre Acceso) ───────────────────────
   services.logind = {
