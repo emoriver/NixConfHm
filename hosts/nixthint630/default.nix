@@ -100,6 +100,7 @@
         6600 # MPD
         46855 # spotifyd zeroconf
         50300 # Porta P2P Soulseek
+        9091 # Porta di Transmission
       ];
       allowedUDPPorts = [
         5353 # Utile per mDNS/Avahi
