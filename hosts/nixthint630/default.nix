@@ -17,6 +17,7 @@
 
     ../../modules/nixos/services/streaming.nix
     ../../modules/nixos/services/soulseek.nix
+    ../../modules/nixos/services/transmission.nix
 
     # utenti - !! -
     ../../modules/nixos/users/emoriver.nix
